@@ -50,3 +50,7 @@ The image is an original infographic drawn programmatically
 (Python/Pillow) for this entry: a dated header, a lead panel,
 four story panels, an economy strip and a ticker. No
 third-party images or text are reproduced.
+
+## About this repository
+
+This repository is an entry for a [make.fun](https://make.fun) competition. make.fun is a contest platform where participants build software with AI assistance and compete on the quality of the result. The code here was produced as a contest submission, with AI tools used as part of the process.
